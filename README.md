@@ -10,8 +10,6 @@ O Projeto Vórtice implementa uma plataforma inteligente e de custo otimizado pa
 
 A interface web simples permite iniciar o servidor e visualizar seu status atual, incluindo o endereço IP para conexão.
 
-**[IMAGEM: Screenshot do index.html]**
-
 ---
 
 ## 🎯 O Problema
